@@ -129,7 +129,7 @@ void main() {
     test('hassufficientStock should return false when stock is insufficient', () {
       final product = Product(
         id: 101,
-        name: 'Cappuccino',
+        name: 'Cappuccin',
         price: 4.99,
         stock: 10,
         category: 'Electronics',
