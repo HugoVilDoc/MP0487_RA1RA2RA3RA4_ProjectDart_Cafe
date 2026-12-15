@@ -151,6 +151,51 @@ void main() {
       expect(product.stock, 75);
     });
 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     test('calculateTotalRevenue should sum all completed orders', () {
       final orders = [
         Order(
